@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/KRoperUK/enterprise-carclub-py/compare/v0.5.0...v0.5.1) (2026-11-30)
+
+
+### Documentation
+
+* record legacy web booking backend endpoints ([#13](https://github.com/KRoperUK/enterprise-carclub-py/issues/13)) ([bfc3f06](https://github.com/KRoperUK/enterprise-carclub-py/commit/bfc3f065c4a6cf90ddb8252ddff4702841f6b037))
+
 ## [0.5.0](https://github.com/KRoperUK/enterprise-carclub-py/compare/v0.4.0...v0.5.0) (2026-11-19)
 
 
